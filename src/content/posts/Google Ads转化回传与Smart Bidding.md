@@ -2,6 +2,7 @@
 title: Google Ads 转化回传与 Smart Bidding
 description: 通过 CRM 或 Google Sheets 来定性邮件，反向优化 Google Ads 的学习，以及 mailto 和复制邮箱的监听。
 publishedAt: 2026-11-17
+updatedAt: 2026-12-10
 category: 技术
 tags:
   - 投流
@@ -207,3 +208,5 @@ mailto 的直接点击可以通过静默 webhook 生成一个短码，并根据�
 })();
 </script>
 ```
+
+获取到 `campaign_id`、`ad_id`、`gclid` 后就可以回传给 Google Ads 进行优化了。另外，在 iOS 和欧洲流量里，Google Ads 点击有时带的不是 `gclid`，而是 `gbraid` / `wbraid`。而且欧洲的隐私权比较麻烦，还得 accept cookies 才能进行持久化储存以及获取到 `gclid` 等参数。
