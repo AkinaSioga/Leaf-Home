@@ -16,7 +16,7 @@ draft: false
 
 这时候我们可以通过邮箱的 CRM（如 zoho CRM）绑定 google ads 或者连接到 Zoho Flow 的 plugins，这样在来询盘的时候可以在 CRM 或者 google sheets（如果不想用 CRM 或者 Zoho flow 这个中间件）来定性邮件，是否成交来反向优化 google ads 的学习，清洗掉噪音，进而正向提高 smart bidding 的算法。
 
-至于 `mailto:`，可以参考[第一篇文章《邮箱 Google Ads 投流转化》](../邮箱google-ads投流转化/)。
+至于 `mailto:`，可以参考[第一篇文章《邮箱 Google Ads 投流转化》](../google-ads-email-conversion/)。
 
 另关于 mailto 再补充两点，由于这种 gclid 只针对回传而不针对优化，所以还是得在 ga4 加个 copy event 监听以及 mailto 的 get gclid，这样才能优化算法。
 
